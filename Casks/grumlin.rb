@@ -1,6 +1,6 @@
 cask "grumlin" do
-  version "1.1.2"
-  sha256 "4893ab6861ccfe17c242b47dcb523f62f5832705851cd1acd47358caee7b46f6"
+  version "1.2"
+  sha256 "1bb9bccb52ede81940d56745619c304800d451b6cd2a8d806a4355fb36745e6a"
 
   url "https://github.com/ffeaturesque/grumlin/releases/download/v#{version}/Grumlin-#{version}.dmg"
   name "Grumlin"
